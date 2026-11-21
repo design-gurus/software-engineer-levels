@@ -37,3 +37,5 @@ An L6 candidate should prepare for system design more than for coding. The codin
 - The [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles) repository covers the behavioral rounds, one principle per page.
 - [Grokking Amazon Coding Interview](https://www.designgurus.io/course/grokking-amazon-coding-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon) covers the coding rounds.
 - [How levels map across companies](../guides/how-levels-map-across-companies.md) compares this company with the others in this repository.
+- Free article: [Amazon interview guide](https://www.designgurus.io/blog/amazon-interview-guide?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon), covering the process, the questions, and how to prepare.
+- Free answer: [What is the Amazon Bar Raiser?](https://www.designgurus.io/answers/detail/what-is-the-amazon-bar-raiser?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon)

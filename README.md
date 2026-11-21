@@ -91,6 +91,17 @@ Each interviewer suggests a level, and a committee compares the results. Coding 
 
 Amazon uses one level system for the whole company, and L1 to L3 belong to non-engineering roles. Engineering therefore starts at L4, so an Amazon number is one higher than the Google number for the same job.
 
+## Free reading on DesignGurus.io
+
+- Free article: [Google software engineer levels explained](https://www.designgurus.io/blog/google-software-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): L3 to L10 and the terminal level.
+- Free article: [Meta software engineer levels explained](https://www.designgurus.io/blog/meta-software-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): E3 to E10, salaries, and promotion.
+- Free article: [Amazon SDE levels explained](https://www.designgurus.io/blog/amazon-sde-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): SDE I to Principal Engineer, L4 to L8.
+- Free article: [Microsoft software engineer levels explained](https://www.designgurus.io/blog/microsoft-software-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): level 59 to Technical Fellow.
+- Free article: [Staff engineer levels at Google, Meta, Amazon, and Apple](https://www.designgurus.io/blog/staff-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): L6, E6, and ICT5 compared.
+- Free article: [Staff engineer vs senior engineer](https://www.designgurus.io/blog/staff-engineer-vs-senior-engineer?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): scope, expectations, and the interview bar.
+- Free article: [The staff engineer interview](https://www.designgurus.io/blog/staff-engineer-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): what changes from senior, round by round.
+- Free article: [Salary negotiation for software engineers](https://www.designgurus.io/blog/salary-negotiation-for-software-engineers?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): what to say when the recruiter asks for a number.
+
 ## Go deeper
 
 The level is decided in the interview, and from senior level upward it is decided mostly in the design round.
