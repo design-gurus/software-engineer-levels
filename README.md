@@ -9,7 +9,7 @@
 
 Every large technology company ranks its engineers on a numbered set of levels, and no two companies use the same numbers. A senior engineer is L5 at Google, E5 at Meta, L6 at Amazon, ICT4 at Apple, and level 63 at Microsoft. The level decides the scope of the job, and the interview decides the level.
 
-This repository maps the levels at 16 companies and explains what the interview expects at each one. It contains no pay figures. The Design Gurus guide linked from each company page covers compensation.
+This repository maps the levels at 17 companies and explains what the interview expects at each one. It contains no pay figures. The Design Gurus guide linked from each company page covers compensation.
 
 ## Software engineer levels compared
 
@@ -49,6 +49,7 @@ These levels are commonly reported by employees and candidates, not published by
 | [Salesforce](companies/salesforce.md) | AMTS to Distinguished Engineer | Five of eight levels are MTS titles |
 | [LinkedIn](companies/linkedin.md) | IC1 to IC8 | IC1 is an apprenticeship, so graduates start at IC2 |
 | [Stripe](companies/stripe.md) | L1 to L7 | Seven levels share three public titles |
+| [OpenAI](companies/openai.md) | L2 to L7 | No published level system, and most engineers share one title |
 | [Airbnb](companies/airbnb.md) | G7 to G12 | No level code appears on any posting |
 | [Atlassian](companies/atlassian.md) | P30 to P90 | Codes rise in tens, and managers use a separate band |
 | [Infosys](companies/infosys.md) | JL3B to JL8 | The letter suffix runs in reverse: JL3B is below JL3A |

@@ -20,6 +20,7 @@ All levels here are commonly reported by employees and candidates, not published
 | [Salesforce](salesforce.md) | AMTS to Distinguished Engineer | SMTS | None published, SMTS reported |
 | [LinkedIn](linkedin.md) | IC1 to IC8 | IC3 | IC3 |
 | [Stripe](stripe.md) | L1 to L7 | L3 | L3 |
+| [OpenAI](openai.md) | L2 to L7 | L4 | None reported |
 | [Airbnb](airbnb.md) | G7 to G12 | G9 | G9 |
 | [Atlassian](atlassian.md) | P30 to P90 | P50 | P50 |
 | [Infosys](infosys.md) | JL3B to JL8 | JL5 | None reported |
@@ -45,6 +46,7 @@ Each cell shows the level that is closest to that career stage. A range means th
 | Salesforce | AMTS | MTS | SMTS to LMTS | PMTS | Architect | Principal Architect |
 | LinkedIn | IC2 | IC2 to IC3 | IC3 | IC4 | IC5 | IC6 to IC7 |
 | Stripe | L1 | L2 | L3 | L4 | L5 | L6 |
+| OpenAI | L2 | L3 | L4 | L5 | L6 | L7 |
 | Airbnb | G7 | G8 | G9 | G10 | G11 | G12 |
 | Atlassian | P30 | P40 | P50 | P60 | P70 | P80 |
 
