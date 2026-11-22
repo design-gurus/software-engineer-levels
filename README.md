@@ -126,6 +126,8 @@ The level is decided in the interview, and from senior level upward it is decide
 
 Related free repositories: [Staff Engineer Interview](https://github.com/design-gurus/staff-engineer-interview), [Engineering Manager Interview](https://github.com/design-gurus/engineering-manager-interview), [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles), and [Grokking System Design](https://github.com/design-gurus/grokking-system-design).
 
+For the system design round, see [Grokking System Design](https://github.com/design-gurus/grokking-system-design), the free companion guide with 30 patterns, 59 question walkthroughs, and 35 cheat sheets.
+
 ## Contributing
 
 Corrections and new companies are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and cite a public source for any level you add.
