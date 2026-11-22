@@ -53,5 +53,6 @@ This page defines the codes and titles that appear in level tables. Usage differ
 ## Go deeper
 
 - [How levels map across companies](how-levels-map-across-companies.md) shows these codes side by side.
+- Lesson: [Staff Levels at Large Companies](https://www.designgurus.io/course-play/grokking-staff-engineer-interview/doc/staff-levels-at-large-companies?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=guides-glossary), in Grokking Staff Engineer Interview
 - [Understanding software engineer job levels](https://www.designgurus.io/blog/understanding-faang-software-engineer-job-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=guides-glossary) is the full Design Gurus guide to levels at the largest companies.
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=guides-glossary) prepares for the round that most often decides the level.

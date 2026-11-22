@@ -36,6 +36,7 @@ E5 and above add system design and behavioral rounds that carry real weight. Sen
 ## Go deeper
 
 - Full guide: [Meta levels explained](https://www.designgurus.io/blog/meta-software-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-meta) on the Design Gurus blog, with years of experience and compensation at each level.
+- Lesson: [Who Should Take This Course?](https://www.designgurus.io/course-play/grokking-meta-coding-interview/doc/who-should-take-this-course?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-meta), in Grokking Meta Coding Interview
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-meta) prepares for the round that most often decides the level.
 - [Grokking Staff Engineer Interview](https://www.designgurus.io/course/grokking-staff-engineer-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-meta) covers the interviews for staff level and above.
 - [How levels map across companies](../guides/how-levels-map-across-companies.md) compares this company with the others in this repository.

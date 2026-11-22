@@ -35,6 +35,7 @@ Interviews at level 63 and above put heavy weight on system design, and that rou
 ## Go deeper
 
 - Full guide: [Microsoft levels explained](https://www.designgurus.io/blog/microsoft-software-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-microsoft) on the Design Gurus blog, with years of experience and compensation at each level.
+- Lesson: [Who Should Take This Course?](https://www.designgurus.io/course-play/grokking-microsoft-coding-interview/doc/who-should-take-this-course?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-microsoft), in Grokking Microsoft Coding Interview
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-microsoft) prepares for the round that most often decides the level.
 - [Grokking Staff Engineer Interview](https://www.designgurus.io/course/grokking-staff-engineer-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-microsoft) covers the interviews for staff level and above.
 - [How levels map across companies](../guides/how-levels-map-across-companies.md) compares this company with the others in this repository.

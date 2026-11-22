@@ -91,6 +91,17 @@ Each interviewer suggests a level, and a committee compares the results. Coding 
 
 Amazon uses one level system for the whole company, and L1 to L3 belong to non-engineering roles. Engineering therefore starts at L4, so an Amazon number is one higher than the Google number for the same job.
 
+## Course lessons to start with
+
+- [Staff Levels at Large Companies](https://www.designgurus.io/course-play/grokking-staff-engineer-interview/doc/staff-levels-at-large-companies?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): how the staff level is named and scoped at large companies, in Grokking Staff Engineer Interview
+- [Senior and Staff Engineers](https://www.designgurus.io/course-play/grokking-staff-engineer-interview/doc/senior-and-staff-engineers?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): how the two levels differ in scope and judgment, in Grokking Staff Engineer Interview
+- [How Hiring Committees Decide Between Senior and Staff](https://www.designgurus.io/course-play/grokking-staff-engineer-interview/doc/how-hiring-committees-decide-between-senior-and-staff?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): how interview feedback becomes a level decision, in Grokking Staff Engineer Interview
+- [Down Leveling: Causes and Responses](https://www.designgurus.io/course-play/grokking-staff-engineer-interview/doc/down-leveling-causes-and-responses?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): why a lower offer happens and how to respond, in Grokking Staff Engineer Interview
+- [Negotiating the Level](https://www.designgurus.io/course-play/grokking-staff-engineer-interview/doc/negotiating-the-level?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): how to ask for a level review, in Grokking Staff Engineer Interview
+- [Differences Between an IC and Manager Roles](https://www.designgurus.io/course-play/grokking-the-engineering-manager-interview/doc/differences-between-an-ic-and-manager-roles?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): how the two tracks differ in daily work, in Grokking the Engineering Manager Interview
+- [Understanding the Different Job Offers](https://www.designgurus.io/course-play/grokking-tech-salary-negotiations/doc/understanding-the-different-job-offers?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): how to compare offers from two companies, in Grokking Tech Salary Negotiations
+- [Understanding the Full Compensation Package](https://www.designgurus.io/course-play/grokking-tech-salary-negotiations/doc/understanding-the-full-compensation-package?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): the parts of an offer beyond base salary, in Grokking Tech Salary Negotiations
+
 ## Free reading on DesignGurus.io
 
 - Free article: [Google software engineer levels explained](https://www.designgurus.io/blog/google-software-engineer-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=readme): L3 to L10 and the terminal level.

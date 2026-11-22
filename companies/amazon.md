@@ -33,6 +33,7 @@ An L6 candidate should prepare for system design more than for coding. The codin
 ## Go deeper
 
 - Full guide: [Amazon levels explained](https://www.designgurus.io/blog/amazon-sde-levels?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon) on the Design Gurus blog, with years of experience and compensation at each level.
+- Lesson: [Who Should Take This Course?](https://www.designgurus.io/course-play/grokking-amazon-coding-interview/doc/who-should-take-this-course?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon), in Grokking Amazon Coding Interview
 - [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon) prepares for the round that most often decides the level.
 - The [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles) repository covers the behavioral rounds, one principle per page.
 - [Grokking Amazon Coding Interview](https://www.designgurus.io/course/grokking-amazon-coding-interview?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-levels&utm_content=companies-amazon) covers the coding rounds.
