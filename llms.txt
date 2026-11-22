@@ -1,0 +1,69 @@
+# Software Engineer Levels
+
+> Engineering ladders at 17 companies, how levels map across them, and what interviews expect at each level. A free guide from DesignGurus.io, in plain Markdown, with no account required.
+
+Each page is short and ends with links to full course lessons and free articles. Each description below is the opening sentence of that page.
+
+## Companies
+
+- [Airbnb Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/airbnb.md): Airbnb engineering levels are commonly reported as G7 to G12.
+- [Amazon Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/amazon.md): Amazon software development engineer (SDE) levels run from L4 to L8.
+- [Apple Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/apple.md): Apple engineering levels run from ICT2 to ICT6.
+- [Atlassian Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/atlassian.md): Atlassian engineering levels run from P30 to P90, and the codes rise in steps of ten.
+- [Google Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/google.md): Google software engineer levels run from L3 to L10.
+- [Infosys Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/infosys.md): Infosys job levels run from JL3 to JL8, with letter suffixes at two of them.
+- [LinkedIn Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/linkedin.md): LinkedIn engineering levels run from IC1 to IC8.
+- [Meta Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/meta.md): Meta software engineer levels run from E3 to E10.
+- [Microsoft Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/microsoft.md): Microsoft software engineer levels run from 59 to 80.
+- [Netflix Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/netflix.md): Netflix engineer levels run from L3 to L7.
+- [Nvidia Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/nvidia.md): Nvidia software engineer levels run from IC1 to IC8, where IC stands for individual contributor.
+- [OpenAI Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/openai.md): OpenAI engineering levels are reported to run from L2 to L7.
+- [Oracle Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/oracle.md): Oracle engineering career levels run from IC1 to IC6.
+- [Salesforce Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/salesforce.md): Salesforce engineering has eight levels, from Associate Member of Technical Staff to Distinguished Engineer.
+- [Stripe Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/stripe.md): Stripe engineering levels run from L1 to L7, but Stripe uses only three public job titles for them.
+- [TCS Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/tcs.md): TCS (Tata Consultancy Services) grades run from C1Y to SP1.
+- [Uber Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels/blob/main/companies/uber.md): Uber software engineer levels run from 3 to 8, and level 5 is split into 5a and 5b.
+
+## Guides
+
+- [Down-Leveling: Why It Happens and What to Do](https://github.com/design-gurus/software-engineer-levels/blob/main/guides/down-leveling.md): Down-leveling means receiving an offer one level below the level a candidate interviewed for.
+- [Glossary of Level Terms](https://github.com/design-gurus/software-engineer-levels/blob/main/guides/glossary.md): This page defines the codes and titles that appear in level tables.
+- [How Interviews Change by Level](https://github.com/design-gurus/software-engineer-levels/blob/main/guides/how-interviews-change-by-level.md): The rounds stay similar from one level to the next, but their weight changes.
+- [How Software Engineer Levels Map Across Companies](https://github.com/design-gurus/software-engineer-levels/blob/main/guides/how-levels-map-across-companies.md): Levels at different companies map by scope, not by number or title.
+- [Individual Contributor and Management Tracks](https://github.com/design-gurus/software-engineer-levels/blob/main/guides/individual-contributor-vs-management-tracks.md): Most large technology companies run two parallel career tracks from senior level upward.
+- [What Each Software Engineer Level Is Expected to Do](https://github.com/design-gurus/software-engineer-levels/blob/main/guides/what-each-level-is-expected-to-do.md): A level is a statement about three things: the scope of the problems an engineer owns, how much direction the engineer needs, and how far the engineer's influence reaches.
+
+## Related free guides
+
+- [Grokking System Design](https://github.com/design-gurus/grokking-system-design): 30 patterns, 59 question walkthroughs, 35 cheat sheets, and guides for 122 companies.
+- [Grokking Coding Interview](https://github.com/design-gurus/grokking-coding-interview): The 41 coding patterns and how to recognize each one in a new problem.
+- [Grokking AI System Design](https://github.com/design-gurus/grokking-ai-system-design): Building blocks and design questions for machine learning, LLM, and agent design rounds.
+- [Design Patterns](https://github.com/design-gurus/design-patterns): The 22 Gang of Four patterns and more than 60 system design patterns.
+- [Best System Design Resources](https://github.com/design-gurus/best-system-design-resources): Courses, books, papers, and videos, sorted by level.
+- [Best System Design Courses](https://github.com/design-gurus/best-system-design-courses): System design courses compared by format, depth, and level.
+- [System Design Numbers](https://github.com/design-gurus/system-design-numbers): Latency numbers, availability tables, traffic formulas, and ten worked capacity estimations.
+- [API Design Interview](https://github.com/design-gurus/api-design-interview): A six-step method for the API design round, the core concepts, and eight question walkthroughs.
+- [Frontend System Design Interview](https://github.com/design-gurus/frontend-system-design-interview): The client side of system design: rendering, state, caching, performance, and eight question walkthroughs.
+- [Mobile System Design Interview](https://github.com/design-gurus/mobile-system-design-interview): System design for iOS and Android engineers: offline sync, caching, push, performance, and eight question walkthroughs.
+- [Microservices Interview Questions](https://github.com/design-gurus/microservices-interview-questions): About 100 questions with short model answers, from service boundaries to sagas and migration.
+- [Concurrency Interview](https://github.com/design-gurus/concurrency-interview): Core concepts and nine classic problems solved in Java, Python, and Go.
+- [DevOps and SRE Interview](https://github.com/design-gurus/devops-sre-interview): The loop round by round: troubleshooting, Linux and networking, SRE system design, and incident response.
+- [Data Engineering Interview](https://github.com/design-gurus/data-engineering-interview): SQL, data modeling, and pipeline design rounds, with six pipeline design walkthroughs.
+- [Forward Deployed Engineer Interview](https://github.com/design-gurus/forward-deployed-engineer-interview): The forward deployed engineer loop, the decomposition round, and the loops at five companies.
+- [Solutions Architect Interview](https://github.com/design-gurus/solutions-architect-interview): Architecture design, customer discovery, and presentation rounds, with loops at five cloud and data companies.
+- [Staff Engineer Interview](https://github.com/design-gurus/staff-engineer-interview): What changes at staff level: the loop, system design at staff scope, the project deep dive, and down-leveling.
+- [Engineering Manager Interview](https://github.com/design-gurus/engineering-manager-interview): The manager loop round by round: people management, project retrospective, behavioral, and system design for managers.
+- [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles): All 16 principles with interview questions, sample answers, and how the Amazon loop works.
+- [Google Interview Guide](https://github.com/design-gurus/google-interview-guide): The whole Google loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Meta Interview Guide](https://github.com/design-gurus/meta-interview-guide): The whole Meta loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Amazon Interview Guide](https://github.com/design-gurus/amazon-interview-guide): The whole Amazon loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Microsoft Interview Guide](https://github.com/design-gurus/microsoft-interview-guide): The whole Microsoft loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Apple Interview Guide](https://github.com/design-gurus/apple-interview-guide): The whole Apple loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Netflix Interview Guide](https://github.com/design-gurus/netflix-interview-guide): The whole Netflix loop: process, coding, system design, behavioral, levels, and a question bank.
+- [OpenAI Interview Guide](https://github.com/design-gurus/openai-interview-guide): The whole OpenAI loop: process, coding, system design, behavioral, levels, and a question bank.
+
+## Optional
+
+The paid course this guide accompanies, for full lessons and worked solutions.
+
+- [Course on DesignGurus.io](https://www.designgurus.io/course/grokking-the-system-design-interview): The course linked throughout this guide.
